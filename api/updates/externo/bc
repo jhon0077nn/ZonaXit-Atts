@@ -2,10 +2,10 @@
     "schema":  2,
     "product":  "externo",
     "brand_id":  "bc",
-    "identity_sha256":  "d3d7fb836880aa7dc6664ed9b88e3a5257f9bc159acbe9e9ea76980f88646fbb",
-    "version":  "1.0.0",
+    "identity_sha256":  "2bda4cbd4c35f46722f917b28298515ea9bf94957fa23b0e2bf3495f55c36932",
+    "version":  "1.2.9",
     "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/BCCorp.exe",
-    "sha256":  "95fba7352fa46b40bfcb249bdb07eb492cfb26c0f2ccfe27c82b6995b25e5b9b",
-    "size":  2671438,
-    "changelog":  "Versão inicial BC CORP."
+    "sha256":  "d99e4ecccdd3ad6a3e7c8a5e9d9747cf047b05e7032084aedc908d8bf53d2a0c",
+    "size":  2634321,
+    "changelog":  "Aimbot Safe refeito com a logica do ZmInternal original: troca dupla de osso, cursor oculto, Ombro Esquerdo e Delay Aim (Full Capa, 1, 2, 3 peito e Aleatorio)."
 }
