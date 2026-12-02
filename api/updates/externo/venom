@@ -1,0 +1,11 @@
+{
+    "schema":  2,
+    "product":  "externo",
+    "brand_id":  "venom",
+    "identity_sha256":  "ebdf33929312ee4b452af9a6b4f8a92e6a23e47d28ec797012fd7975d584d5e0",
+    "version":  "1.2.9",
+    "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/VenomXit.exe",
+    "sha256":  "57ed14759ca4e9b067df236605de1ff54a79f243644214a3d63ac26b799b9b13",
+    "size":  2990770,
+    "changelog":  "Aimbot Safe refeito com a logica do ZmInternal original: troca dupla de osso, cursor oculto, Ombro Esquerdo e Delay Aim (Full Capa, 1, 2, 3 peito e Aleatorio)."
+}
