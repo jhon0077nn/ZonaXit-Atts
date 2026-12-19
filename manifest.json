@@ -1,26 +1,26 @@
 {
+    "changelog":  "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica.",
+    "generated_at_utc":  "2026-12-19T02:13:18.6709307Z",
     "schema":  1,
     "core_version":  "1.2.3",
-    "changelog":  "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica.",
-    "generated_at_utc":  "2026-12-19T02:03:12.4446896Z",
     "builds":  {
                    "bc":  {
-                              "version":  "1.2.3",
-                              "name":  "BC CORP",
                               "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/BCCorp.exe",
+                              "name":  "BC CORP",
+                              "version":  "1.2.3",
                               "sha256":  "26b352eadd5fcba5755ab162d36a271dbec4308913a8d48e6083a335406ba26b"
                           },
-                   "venom":  {
-                                 "version":  "1.2.3",
-                                 "name":  "VENOM XIT",
-                                 "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/VenomXit.exe",
-                                 "sha256":  "83d740b05781034cd1efb705955f4a5e718b8d0530d4958000becc2eee9f1fa1"
-                             },
                    "znx":  {
-                               "version":  "1.2.3",
-                               "name":  "ZONA XIT",
                                "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/Externo.exe",
+                               "name":  "ZONA XIT",
+                               "version":  "1.2.3",
                                "sha256":  "7ee09c25719cf39649ea95b462710afdb41e2f4a4cfb7ebfe2a3f6013760fdb2"
-                           }
+                           },
+                   "venom":  {
+                                 "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/VenomXit.exe",
+                                 "name":  "VENOM XIT",
+                                 "version":  "1.2.3",
+                                 "sha256":  "83d740b05781034cd1efb705955f4a5e718b8d0530d4958000becc2eee9f1fa1"
+                             }
                }
 }

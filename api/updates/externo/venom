@@ -1,11 +1,11 @@
-{
-    "schema":  2,
-    "product":  "externo",
-    "brand_id":  "venom",
-    "identity_sha256":  "ebdf33929312ee4b452af9a6b4f8a92e6a23e47d28ec797012fd7975d584d5e0",
-    "version":  "1.3.0",
-    "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/VenomXit.exe",
-    "sha256":  "4241d36f920cc1e135f1286e5486bb43f28b91555d46a7f4b9712c3fbdd5c64e",
-    "size":  2997426,
-    "changelog":  "OB56: BackJump, Gelo Invertido/Gelo no Pe, colliders e deteccao do lobby corrigidos; offsets do Tracking 2x atualizados; janela de logs removida."
+﻿{
+  "schema": 2,
+  "product": "externo",
+  "brand_id": "venom",
+  "identity_sha256": "ebdf33929312ee4b452af9a6b4f8a92e6a23e47d28ec797012fd7975d584d5e0",
+  "version": "1.2.3",
+  "url": "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/VenomXit.exe",
+  "sha256": "83d740b05781034cd1efb705955f4a5e718b8d0530d4958000becc2eee9f1fa1",
+  "size": 2771456,
+  "changelog": "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica."
 }
