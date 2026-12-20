@@ -1,11 +1,11 @@
-﻿{
-  "schema": 2,
-  "product": "externo",
-  "brand_id": "venom",
-  "identity_sha256": "ebdf33929312ee4b452af9a6b4f8a92e6a23e47d28ec797012fd7975d584d5e0",
-  "version": "1.2.3",
-  "url": "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/VenomXit.exe",
-  "sha256": "83d740b05781034cd1efb705955f4a5e718b8d0530d4958000becc2eee9f1fa1",
-  "size": 2771456,
-  "changelog": "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica."
+{
+    "schema":  2,
+    "product":  "externo",
+    "brand_id":  "venom",
+    "identity_sha256":  "ebdf33929312ee4b452af9a6b4f8a92e6a23e47d28ec797012fd7975d584d5e0",
+    "version":  "1.2.4",
+    "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/VenomXit.exe",
+    "sha256":  "8965e57602fdb4e20696546dce3ddba4711e7e88365cc1a7b819d8ba0db5298e",
+    "size":  2993330,
+    "changelog":  "Logs de ESP desativados."
 }

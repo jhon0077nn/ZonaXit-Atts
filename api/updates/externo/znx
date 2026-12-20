@@ -1,11 +1,11 @@
-﻿{
-  "schema": 2,
-  "product": "externo",
-  "brand_id": "znx",
-  "identity_sha256": "d3d7fb836880aa7dc6664ed9b88e3a5257f9bc159acbe9e9ea76980f88646fbb",
-  "version": "1.2.3",
-  "url": "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/Externo.exe",
-  "sha256": "7ee09c25719cf39649ea95b462710afdb41e2f4a4cfb7ebfe2a3f6013760fdb2",
-  "size": 2627072,
-  "changelog": "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica."
+{
+    "schema":  2,
+    "product":  "externo",
+    "brand_id":  "znx",
+    "identity_sha256":  "d3d7fb836880aa7dc6664ed9b88e3a5257f9bc159acbe9e9ea76980f88646fbb",
+    "version":  "1.2.4",
+    "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/raw/refs/heads/main/Externo.exe",
+    "sha256":  "1d2937dcc59ce7e32631113cd4a9917f6c7ed345a75c3a9e2500819d6ffc58ee",
+    "size":  2703182,
+    "changelog":  "Logs de ESP desativados."
 }
