@@ -1,26 +1,26 @@
 {
-    "changelog":  "Atualizacao validada da base com preservacao local de nome, logo e cores; sem reversao automatica.",
-    "generated_at_utc":  "2026-12-19T02:13:18.6709307Z",
     "schema":  1,
-    "core_version":  "1.2.3",
+    "core_version":  "1.2.4",
+    "changelog":  "Logs de ESP desativados.",
+    "generated_at_utc":  "2026-12-20T00:07:54.0764441Z",
     "builds":  {
                    "bc":  {
-                              "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/BCCorp.exe",
+                              "version":  "1.2.4",
                               "name":  "BC CORP",
-                              "version":  "1.2.3",
-                              "sha256":  "26b352eadd5fcba5755ab162d36a271dbec4308913a8d48e6083a335406ba26b"
+                              "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/BCCorp.exe",
+                              "sha256":  "cf61a41983181554ffb6bb0a5d9bdadbef922b41afe49b1bc6f696446704e3eb"
                           },
-                   "znx":  {
-                               "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/Externo.exe",
-                               "name":  "ZONA XIT",
-                               "version":  "1.2.3",
-                               "sha256":  "7ee09c25719cf39649ea95b462710afdb41e2f4a4cfb7ebfe2a3f6013760fdb2"
-                           },
                    "venom":  {
-                                 "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/VenomXit.exe",
+                                 "version":  "1.2.4",
                                  "name":  "VENOM XIT",
-                                 "version":  "1.2.3",
-                                 "sha256":  "83d740b05781034cd1efb705955f4a5e718b8d0530d4958000becc2eee9f1fa1"
-                             }
+                                 "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/VenomXit.exe",
+                                 "sha256":  "8965e57602fdb4e20696546dce3ddba4711e7e88365cc1a7b819d8ba0db5298e"
+                             },
+                   "znx":  {
+                               "version":  "1.2.4",
+                               "name":  "ZONA XIT",
+                               "url":  "https://github.com/jhon0077nn/ZonaXit-Atts/releases/latest/download/Externo.exe",
+                               "sha256":  "1d2937dcc59ce7e32631113cd4a9917f6c7ed345a75c3a9e2500819d6ffc58ee"
+                           }
                }
 }
